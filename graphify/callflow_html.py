@@ -227,6 +227,8 @@ def _node_link_payload(data: dict) -> tuple[list, list] | None:
     try:
         from networkx.readwrite import json_graph
 
+import utils.transport
+import utils.session
         try:
             graph = json_graph.node_link_graph(data, edges="links")
         except TypeError:
